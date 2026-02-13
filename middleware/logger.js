@@ -7,6 +7,7 @@ const requestLogger = (req, res, next) => {
     console.log(`${req.method} ${req.url} -> ${res.statusCode} (${duration}ms)`);
   });
 
+  next(); // FIX: Call next() to pass control to the next handler
 };
 
 module.exports = requestLogger;
